@@ -2,7 +2,7 @@
 
 julia_version = "1.12.6"
 manifest_format = "2.0"
-project_hash = "ca948a3ebc7e9f09f0ea8c4cca1747ebf019af63"
+project_hash = "8c1b15e6bca40ad4ce556ce3908d1ae833cf52fa"
 
 [[deps.ANSIColoredPrinters]]
 git-tree-sha1 = "574baf8110975760d391c710b6341da1afa48d8c"
@@ -99,7 +99,7 @@ version = "1.11.0"
 
 [[deps.BayesKNN]]
 deps = ["AbstractMCMC", "Distributions", "NearestNeighbors", "Random", "Statistics"]
-path = ".."
+git-tree-sha1 = "df5a567cbd7d72dbf5d27053adb6d174403d6f3c"
 uuid = "7ac7b2fc-d795-4232-af45-0788aa9f4abc"
 version = "0.1.0"
 
